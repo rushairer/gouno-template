@@ -102,9 +102,12 @@ The default template uses this layout:
 ├── middleware/      # Project middleware wiring
 ├── router/          # Route registration
 ├── utility/         # Project utilities
+├── docs/README.md   # Project-owned documentation entrypoint
 ├── AGENTS.md        # Project engineering contract inherited from the template
 └── Makefile
 ```
+
+The template no longer generates an empty `doc/` placeholder; use **`docs/`** for project-owned documentation and keep historical design/verification records there with clear status labels.
 
 The layout is this template's development convention. Evolve it together with `.gouno/codegen.yaml` and the referenced Codegen templates so generated code never drifts from the project's architecture.
 
